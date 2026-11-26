@@ -1,0 +1,11 @@
+HUD 1.8 / 3.0 1.75 м
+first level simulation: {'win': True, 'score': 4119, 'count': 99, 'reward': 219, 'unlocked': 1}
+desktop flow and storage adapter passed
+viewport 1920 1080 OK
+viewport 1366 768 OK
+viewport 1280 720 OK
+mobile pointer HUD 0.89 м
+viewport 390 844 OK
+viewport 844 390 OK
+viewport 360 640 OK
+page errors []

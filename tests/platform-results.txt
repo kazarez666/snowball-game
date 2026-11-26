@@ -1,0 +1,1 @@
+SDK adapter: no SDK, reward once, refusal, failure, late callback, lock, fullscreen close. Save schema: roundtrip and invalid data. PASS (SDK mocked, not real platform).
