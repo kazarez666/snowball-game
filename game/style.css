@@ -4,3 +4,6 @@
 .scorepop{position:absolute;left:50%;top:46%;font-size:clamp(16px,3vw,30px);font-weight:1000;color:#fff7bc;text-shadow:0 2px 0 #a97828,0 3px 8px #254a66}.starhint{font-size:10px;margin-top:4px;color:#a67d37}@media(max-width:600px){.starhint{display:none}}
 
 .finishbtn{pointer-events:auto!important;width:100%;margin-top:5px;font-size:12px;min-height:34px}.mission:has(.finishbtn:not([hidden])){border:2px solid #9cd5c8}
+
+.ability b svg{width:28px;height:28px;display:block;margin:auto}.ability:not(.cool):active{transform:scale(.94)}.ability.cool b{font-variant-numeric:tabular-nums}
+@media(max-height:500px){.ability b svg{width:21px;height:21px}}

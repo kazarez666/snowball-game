@@ -1,0 +1,1 @@
+PASS: SVG ability icons, all four cooldowns, actual major impact/waves, effects preference, defeat/retry, skin purchase/equip, endless entry and timeout; no JS errors. Shop and endless entry use seeded profile.
