@@ -5,5 +5,8 @@
 
 .finishbtn{pointer-events:auto!important;width:100%;margin-top:5px;font-size:12px;min-height:34px}.mission:has(.finishbtn:not([hidden])){border:2px solid #9cd5c8}
 
+.radar{position:absolute;right:14px;top:90px;padding:5px;border:2px solid #eaf8ff;border-radius:14px;background:#173e61;color:white;box-shadow:0 3px 0 #12304a;text-align:center;pointer-events:none}.radar canvas{display:block;width:108px;height:108px;border-radius:8px}.radar small{font-size:10px;color:#c7e5f2}@media(max-width:600px){.radar{right:8px;top:110px;padding:3px}.radar canvas{width:66px;height:66px}.radar small{display:none}.starhint{display:block;font-size:9px}}@media(max-height:500px){.radar{top:65px}.radar canvas{width:60px;height:60px}.radar small{display:none}}
 .ability b svg{width:28px;height:28px;display:block;margin:auto}.ability:not(.cool):active{transform:scale(.94)}.ability.cool b{font-variant-numeric:tabular-nums}
 @media(max-height:500px){.ability b svg{width:21px;height:21px}}
+
+.radar{max-width:132px}.radar small{display:block;max-width:108px;line-height:1.2;margin-top:3px}@media(max-width:600px),(max-height:500px){.radar small{display:none}}@media(max-width:600px) and (min-height:600px){#touch{bottom:95px}}

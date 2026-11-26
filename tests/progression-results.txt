@@ -1,0 +1,6 @@
+Dash with no held direction: PASS
+Named target logic (direct collect unit scenario): PASS
+Reward, optional challenge star, replay best stars: PASS (settlement fixture)
+Adaptive resolution response: PASS (synthetic frame timing)
+Headless render CPU ms: [{"level": 1, "backend": "Canvas", "median": 40.399999999965075, "max": 109.60000000003492}, {"level": 16, "backend": "Canvas", "median": 59.20000000001164, "max": 74.40000000002328}, {"level": 30, "backend": "Canvas", "median": 64.20000000001164, "max": 79.79999999998836}]
+Conservative ad-free economy (no daily, no record, no combo bonus, no reward upgrade): [5, 5, 5, 5, 5, 5] remaining coins: 362
